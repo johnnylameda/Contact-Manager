@@ -1,0 +1,6 @@
+Steps to use the files(Java)
+Step 1: Download all the files.
+Step 2: Put all the files in one folder.
+Step 3: Open it in your development environment.
+Step 4: Make sure all the files and images are placed correctly to avoid errors/malfunctions.
+Step 5: Try to run it, and if it works. You're good to go! Congrats!
